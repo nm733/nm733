@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,100:0A0F1A&height=200&section=header&text=Noor%20Mohamed&fontColor=ffffff&fontSize=50" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=00E5FF&center=true&vCenter=true&width=600&lines=Initializing+JARVIS...;Embedded+Systems+%7C+IoT+%7C+AI;Building+things+that+talk+to+hardware" />
 </p>
 
